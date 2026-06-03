@@ -1,1 +1,6 @@
-<Solution />
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="PrimeiroProjetoComGit/PrimeiroProjetoComGit.csproj" />
+</Solution>
